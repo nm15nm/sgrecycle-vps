@@ -74,10 +74,10 @@ export default function BlogPage() {
               className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6"
               variants={fadeInUp}
             >
-              Sustainability Insights
+              Sustainability <span className="text-eco-green">Insights</span>
             </motion.h1>
             <motion.p
-              className="text-xl text-sky-blue/90 leading-relaxed max-w-2xl mx-auto"
+              className="text-xl text-white/90 leading-relaxed max-w-2xl mx-auto"
               variants={fadeInUp}
             >
               Discover the latest in recycling technology, environmental
@@ -271,24 +271,27 @@ export default function BlogPage() {
               className="text-3xl lg:text-4xl font-bold mb-6"
               variants={fadeInUp}
             >
-              Stay Updated with SG Recycle
+              Ready to Get Started?
             </motion.h2>
             <motion.p className="text-xl opacity-90 mb-8" variants={fadeInUp}>
-              Subscribe to our newsletter for the latest insights on sustainable
-              recycling and environmental technology.
+              Explore our success stories or get in touch to discuss how our smart recycling solutions can benefit your organization.
             </motion.p>
             <motion.div
-              className="flex flex-col sm:flex-row gap-4 max-w-md mx-auto"
+              className="flex flex-col sm:flex-row gap-4 justify-center"
               variants={fadeInUp}
             >
-              <input
-                type="email"
-                placeholder="Enter your email"
-                className="flex-1 px-6 py-3 rounded-full text-gray-900 focus:outline-none focus:ring-2 focus:ring-white"
-              />
-              <button className="bg-deep-blue hover:bg-deep-blue/90 text-white font-semibold py-3 px-8 rounded-full transition-colors duration-200">
-                Subscribe
-              </button>
+              <a 
+                href="/case-studies"
+                className="bg-white text-eco-green hover:bg-gray-100 font-semibold py-4 px-8 rounded-lg transition-colors duration-200 text-center"
+              >
+                View Case Studies
+              </a>
+              <a 
+                href="/get-quote"
+                className="border-2 border-white text-white hover:bg-white hover:text-eco-green font-semibold py-4 px-8 rounded-lg transition-colors duration-200 text-center"
+              >
+                Contact Us
+              </a>
             </motion.div>
           </div>
         </div>

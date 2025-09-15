@@ -7,9 +7,12 @@ import Logo from './Logo';
 import { cn } from '@/lib/utils';
 
 const navigation = [
-  { name: 'Home', href: '/' },
+  { name: 'About Us', href: '/about' },
+  { name: 'Solutions', href: '/solutions' },
+  { name: 'Partners', href: '/partner' },
+  { name: 'Case Studies', href: '/case-studies' },
+  { name: 'Glossary', href: '/glossary' },
   { name: 'Blog', href: '/blog' },
-  { name: 'Contact', href: '/contact' },
 ];
 
 export default function Header() {
@@ -51,7 +54,7 @@ export default function Header() {
             {/* CTA Button */}
             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
               <Link
-                href="/contact"
+                href="/get-quote"
                 className="bg-eco-green text-white px-6 py-2 rounded-full font-semibold hover:bg-eco-green/90 transition-colors duration-200 shadow-md hover:shadow-lg"
               >
                 Get Quote
@@ -111,7 +114,7 @@ export default function Header() {
                   </Link>
                 ))}
                 <Link
-                  href="/contact"
+                  href="/get-quote"
                   className="block bg-eco-green text-white px-6 py-3 rounded-full font-semibold text-center hover:bg-eco-green/90 transition-colors duration-200"
                   onClick={() => setIsMenuOpen(false)}
                 >

@@ -40,18 +40,14 @@ const footerLinks = [
     title: 'Company',
     links: [
       { name: 'About Us', href: '/about' },
-      { name: 'Our Mission', href: '/mission' },
-      { name: 'Sustainability', href: '/sustainability' },
-      { name: 'Careers', href: '/careers' },
+      { name: 'Our Mission', href: '/about#mission' },
     ],
   },
   {
     title: 'Solutions',
     links: [
-      { name: 'Bottle Recycling', href: '/solutions/bottles' },
-      { name: 'Paper Recycling', href: '/solutions/paper' },
-      { name: 'Custom Solutions', href: '/solutions/custom' },
-      { name: 'Maintenance', href: '/solutions/maintenance' },
+      { name: 'RVM S88', href: '/solutions#rvm-s88' },
+      { name: 'Solar Bin', href: '/solutions#solar-bin' },
     ],
   },
   {
@@ -59,8 +55,8 @@ const footerLinks = [
     links: [
       { name: 'Blog', href: '/blog' },
       { name: 'Case Studies', href: '/case-studies' },
-      { name: 'Downloads', href: '/downloads' },
-      { name: 'Support', href: '/support' },
+      { name: 'Partners', href: '/partner' },
+      { name: 'Glossary', href: '/glossary' },
     ],
   },
 ];

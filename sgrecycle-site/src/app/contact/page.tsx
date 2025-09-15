@@ -226,7 +226,7 @@ export default function ContactPage() {
               Get in Touch
             </motion.h1>
             <motion.p
-              className="text-xl text-sky-blue/90 leading-relaxed max-w-2xl mx-auto"
+              className="text-xl text-eco-green/90 leading-relaxed max-w-2xl mx-auto"
               variants={fadeInUp}
             >
               Ready to transform your waste management? Partner with SG Recycle
