@@ -5,38 +5,25 @@ import Image from 'next/image';
 import { fadeInUp, staggerContainer } from '@/lib/animations';
 
 export default function PartnersPage() {
-  const partners = [
-    // Technology Partners
-    { name: 'Microsoft Azure', logo: '/images/partners/microsoft-azure.svg', description: 'Cloud infrastructure and AI services' },
-    { name: 'AWS', logo: '/images/partners/aws.svg', description: 'Cloud computing platform' },
-    { name: 'Google Cloud', logo: '/images/partners/google-cloud.svg', description: 'Machine learning and analytics' },
-    { name: 'Siemens', logo: '/images/partners/siemens.svg', description: 'Industrial IoT solutions' },
-    { name: 'Intel', logo: '/images/partners/intel.svg', description: 'Edge computing hardware' },
-    { name: 'NVIDIA', logo: '/images/partners/nvidia.svg', description: 'AI and machine learning acceleration' },
-    
-    // Government & Public Sector
-    { name: 'NEA Singapore', logo: '/images/partners/nea.svg', description: 'National Environment Agency' },
-    { name: 'HDB', logo: '/images/partners/hdb.svg', description: 'Housing Development Board' },
-    { name: 'PUB Singapore', logo: '/images/partners/pub.svg', description: 'Public Utilities Board' },
-    { name: 'JTC Corporation', logo: '/images/partners/jtc.svg', description: 'Industrial development' },
-    { name: 'Enterprise Singapore', logo: '/images/partners/enterprise-sg.svg', description: 'Business development agency' },
-    { name: 'SPRING Singapore', logo: '/images/partners/spring.svg', description: 'Standards and innovation' },
-    
-    // Retail & Commercial
-    { name: 'CapitaLand', logo: '/images/partners/capitaland.svg', description: 'Real estate and shopping malls' },
-    { name: 'Mapletree', logo: '/images/partners/mapletree.svg', description: 'Commercial properties' },
-    { name: 'City Developments', logo: '/images/partners/cdl.svg', description: 'Property development' },
-    { name: 'NTUC FairPrice', logo: '/images/partners/fairprice.svg', description: 'Retail chain partnership' },
-    { name: 'Cold Storage', logo: '/images/partners/cold-storage.svg', description: 'Supermarket chain' },
-    { name: 'Giant', logo: '/images/partners/giant.svg', description: 'Hypermarket locations' },
-    
-    // International Partners
-    { name: 'TOMRA', logo: '/images/partners/tomra.svg', description: 'Reverse vending technology' },
-    { name: 'Veolia', logo: '/images/partners/veolia.svg', description: 'Environmental services' },
-    { name: 'Suez', logo: '/images/partners/suez.svg', description: 'Waste management solutions' },
-    { name: 'Coca-Cola', logo: '/images/partners/coca-cola.svg', description: 'Beverage industry partnership' },
-    { name: 'Nestlé', logo: '/images/partners/nestle.svg', description: 'Packaging sustainability' },
-    { name: 'Unilever', logo: '/images/partners/unilever.svg', description: 'Circular economy initiatives' }
+  // Partner logos - add your partner images to /public/images/partners/ folder
+  const partnerImages = [
+    'partner-1.webp',
+    'partner-2.webp', 
+    'partner-3.webp',
+    'partner-4.webp',
+    'partner-5.webp',
+    'partner-6.webp',
+    'partner-7.webp',
+    'partner-8.webp',
+    'partner-9.webp',
+    'partner-10.webp',
+    'partner-11.webp',
+    'partner-12.webp',
+    'partner-13.webp',
+    'partner-14.webp',
+    'partner-15.webp',
+    'partner-16.webp',
+    'partner-17.webp'
   ];
 
   return (
@@ -63,7 +50,7 @@ export default function PartnersPage() {
         </div>
       </motion.section>
 
-      {/* Partners Grid */}
+      {/* Partners Gallery */}
       <motion.section 
         className="py-20 bg-gray-50"
         initial="initial"
@@ -72,34 +59,26 @@ export default function PartnersPage() {
         variants={staggerContainer}
       >
         <div className="container mx-auto px-4">
-          <motion.div className="text-center mb-16" variants={fadeInUp}>
-            <h2 className="text-3xl lg:text-4xl font-bold text-deep-blue mb-6">
-              Trusted Partners Worldwide
-            </h2>
-            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-              We collaborate with leading organizations across technology, government, retail, and international markets to deliver innovative waste management solutions.
-            </p>
-          </motion.div>
-
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
-            {partners.map((partner, index) => (
+          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-8">
+            {partnerImages.map((imageName, index) => (
               <motion.div
                 key={index}
-                className="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-shadow border border-gray-100 text-center"
+                className="bg-white p-6 rounded-lg shadow-sm hover:shadow-md transition-all duration-200 border border-gray-100 flex items-center justify-center min-h-[120px]"
                 variants={fadeInUp}
+                whileHover={{ scale: 1.05 }}
               >
-                <div className="relative h-16 mb-4 flex items-center justify-center">
-                  <div className="w-32 h-12 bg-gray-100 rounded-lg flex items-center justify-center">
-                    {/* Placeholder for partner logo */}
-                    <span className="text-gray-400 text-xs font-medium">{partner.name}</span>
-                  </div>
+                <div className="relative w-full h-16">
+                  <Image
+                    src={`/images/partners/${imageName}`}
+                    alt={`Partner ${index + 1}`}
+                    fill
+                    sizes="(max-width: 768px) 50vw, (max-width: 1024px) 33vw, (max-width: 1280px) 25vw, 20vw"
+                    className="object-contain transition-all duration-300"
+                    onError={(e) => {
+                      e.currentTarget.style.display = 'none';
+                    }}
+                  />
                 </div>
-                <h3 className="text-sm font-semibold text-deep-blue mb-2">
-                  {partner.name}
-                </h3>
-                <p className="text-gray-600 text-xs">
-                  {partner.description}
-                </p>
               </motion.div>
             ))}
           </div>
@@ -108,7 +87,7 @@ export default function PartnersPage() {
 
       {/* Become a Partner CTA */}
       <motion.section 
-        className="py-20 bg-eco-green text-white"
+        className="py-20 bg-deep-blue text-white"
         initial="initial"
         whileInView="animate"
         viewport={{ once: true }}

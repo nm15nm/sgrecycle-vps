@@ -127,9 +127,8 @@ export default function RootLayout({
 
         {/* Icons and Manifest */}
         <link rel="manifest" href="/manifest.json" />
-        <link rel="icon" href="/favicon.ico" sizes="32x32" />
-        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-        <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+        <link rel="icon" href="/icons/favicon-32x32.webp" sizes="32x32" type="image/webp" />
+        <link rel="apple-touch-icon" href="/icons/favicon-32x32.webp" />
 
         {/* Preload Critical Resources */}
         <link

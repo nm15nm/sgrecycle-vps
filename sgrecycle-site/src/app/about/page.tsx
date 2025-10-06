@@ -23,7 +23,7 @@ export default function AboutPage() {
               About <span className="text-eco-green">SG Recycle</span>
             </h1>
             <p className="text-xl text-white/90 mb-8 leading-relaxed">
-              Transforming waste management into a smarter, data-driven system that empowers cities, businesses, and communities to build a more sustainable future.
+              Pioneering EU-approved Reverse Vending Machine technology for aluminum cans and PET bottles, supporting global Extended Producer Responsibility and circular economy initiatives.
             </p>
           </motion.div>
         </div>
@@ -52,7 +52,7 @@ export default function AboutPage() {
                 <h2 className="text-2xl font-bold text-deep-blue">Our Mission</h2>
               </div>
               <p className="text-gray-700 leading-relaxed">
-                To harness smart technology and data-driven insights to redefine waste and recycling management, driving efficiency, sustainability, and smarter cities worldwide.
+                To develop and deploy advanced RVM technology that meets regulatory standards globally, empowering beverage companies to comply with Extended Producer Responsibility while dramatically improving recycling rates and quality.
               </p>
             </motion.div>
 
@@ -69,7 +69,7 @@ export default function AboutPage() {
                 <h2 className="text-2xl font-bold text-deep-blue">Our Vision</h2>
               </div>
               <p className="text-gray-700 leading-relaxed">
-                To be the global leader in intelligent waste management, where smart infrastructure and real-time data empower cities and organizations to achieve cleaner, more sustainable, and resource-efficient futures.
+                To be the trusted global partner for governments, municipalities, and beverage producers, providing future-proof RVM solutions that support mandatory deposit return systems and drive the transition to a circular economy.
               </p>
             </motion.div>
           </div>
@@ -91,16 +91,65 @@ export default function AboutPage() {
             </h2>
             <div className="prose prose-lg mx-auto text-gray-700">
               <p className="leading-relaxed mb-6">
-                Headquartered in Singapore, SG Recycle was founded with a bold idea: to transform waste management into a smarter, data-driven system that empowers cities, businesses, and communities to build a more sustainable future.
+                Headquartered in Singapore, SG Recycle has developed and deployed advanced Reverse Vending Machines (RVMs) for aluminum cans and PET bottles that are officially approved to fulfill EU's Beverage Container Return Schemes (Deposit Return Systems, DRS).
               </p>
               <p className="leading-relaxed mb-6">
-                We saw a challenge — traditional waste collection and recycling often meant inefficiency, overflowing bins, and missed opportunities to recover valuable resources. From this challenge came our mission: to rethink waste infrastructure through intelligent technology.
+                Our technology meets the stringent standards of government-led schemes in Europe and Singapore, making us a trusted solution partner for municipalities, beverage producers, and waste collectors worldwide.
               </p>
               <p className="leading-relaxed mb-6">
-                Today, SG Recycle combines artificial intelligence, IoT-enabled smart bins, and real-time data analytics to modernize waste and recycling management. Our solutions are already powering cities and organizations across Europe, Asia, and the Middle East, making waste systems more efficient, cost-effective, and environmentally responsible.
+                By empowering beverage companies to comply with "take-back" obligations under global Extended Producer Responsibility (EPR) regulations, our RVMs ensure containers are returned, recycled, and reintegrated into the circular economy, helping nations achieve their recycling and zero waste targets.
+              </p>
+              <p className="leading-relaxed mb-6">
+                Unlike traditional RVMs, our machines integrate smart recognition systems to reduce contamination, plus real-time data monitoring for operators, with scalable infrastructure designed for deployment across public spaces, transport hubs, retail chains, and residential areas.
               </p>
             </div>
           </motion.div>
+        </div>
+      </motion.section>
+
+      {/* Global Impact Section */}
+      <motion.section
+        className="py-16 bg-gradient-to-r from-eco-green/10 to-deep-blue/10"
+        variants={staggerContainer}
+        initial="initial"
+        whileInView="animate"
+        viewport={{ once: true }}
+      >
+        <div className="container mx-auto px-4">
+          <motion.div className="max-w-4xl mx-auto text-center mb-12" variants={fadeInUp}>
+            <h2 className="text-3xl font-bold text-deep-blue mb-6">
+              Global Impact & Reach
+            </h2>
+            <p className="text-lg text-gray-700 leading-relaxed">
+              Our EU-approved RVM technology is creating meaningful environmental impact across continents
+            </p>
+          </motion.div>
+
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 max-w-6xl mx-auto">
+            <motion.div variants={fadeInUp}>
+              <h3 className="text-2xl font-bold text-deep-blue mb-6">Europe</h3>
+              <p className="text-gray-700 leading-relaxed mb-4">
+                Opens opportunities for collaboration with EU municipalities and producers already operating under mandatory DRS frameworks. Our technology provides the regulatory compliance needed for seamless integration.
+              </p>
+              <div className="bg-eco-green/10 p-4 rounded-lg">
+                <p className="text-sm text-gray-600 italic">
+                  "Supporting EU's ambitious circular economy goals through proven RVM technology"
+                </p>
+              </div>
+            </motion.div>
+
+            <motion.div variants={fadeInUp}>
+              <h3 className="text-2xl font-bold text-deep-blue mb-6">Environmental Impact</h3>
+              <p className="text-gray-700 leading-relaxed mb-4">
+                Ensures high-quality PET and aluminum recovery, reducing reliance on virgin materials and supporting global carbon reduction goals through improved recycling rates and container quality.
+              </p>
+              <div className="bg-deep-blue/10 p-4 rounded-lg">
+                <p className="text-sm text-gray-600 italic">
+                  "Every container returned through our RVMs contributes to the circular economy"
+                </p>
+              </div>
+            </motion.div>
+          </div>
         </div>
       </motion.section>
 
@@ -283,7 +332,7 @@ export default function AboutPage() {
 
       {/* CTA Section */}
       <motion.section
-        className="py-16 bg-eco-green text-white"
+        className="py-16 bg-deep-blue text-white"
         variants={staggerContainer}
         initial="initial"
         whileInView="animate"

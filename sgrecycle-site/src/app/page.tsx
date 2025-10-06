@@ -3,7 +3,6 @@
 import { motion } from 'framer-motion';
 import { fadeInUp, staggerContainer } from '@/lib/animations';
 import HeroSection from '@/components/HeroSection';
-import ImpactCounter from '@/components/ImpactCounter';
 
 export default function Home() {
   return (
@@ -14,8 +13,6 @@ export default function Home() {
       variants={staggerContainer}
     >
       <HeroSection />
-
-      <ImpactCounter />
 
       {/* Features Section */}
       <motion.section
@@ -32,8 +29,8 @@ export default function Home() {
           >
             {[
               {
-                title: 'Eco-Friendly',
-                description: '100% sustainable recycling processes',
+                title: 'EU-Approved Technology',
+                description: 'RVMs officially approved for EU Beverage Container Return Schemes (DRS)',
                 color: 'eco-green',
                 icon: (
                   <svg
@@ -43,16 +40,16 @@ export default function Home() {
                   >
                     <path
                       fillRule="evenodd"
-                      d="M3.172 5.172a4 4 0 015.656 0L10 6.343l1.172-1.171a4 4 0 115.656 5.656L10 17.657l-6.828-6.829a4 4 0 010-5.656z"
+                      d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
                       clipRule="evenodd"
                     />
                   </svg>
                 ),
               },
               {
-                title: 'Innovative',
-                description: 'Cutting-edge technology for waste management',
-                color: 'sky-blue',
+                title: 'Smart Recognition',
+                description: 'Dual capability with smart recognition systems to reduce contamination',
+                color: 'deep-blue',
                 icon: (
                   <svg
                     className="w-8 h-8"
@@ -68,9 +65,9 @@ export default function Home() {
                 ),
               },
               {
-                title: 'Reliable',
-                description: 'Trusted partner for environmental solutions',
-                color: 'deep-blue',
+                title: 'Global Scalability',
+                description: 'Designed for deployment worldwide - from public spaces to retail chains',
+                color: 'eco-green',
                 icon: (
                   <svg
                     className="w-8 h-8"
@@ -79,7 +76,7 @@ export default function Home() {
                   >
                     <path
                       fillRule="evenodd"
-                      d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z"
+                      d="M10 18a8 8 0 100-16 8 8 0 000 16zM4.332 8.027a6.012 6.012 0 011.912-2.706C6.512 5.73 6.974 6 7.5 6A1.5 1.5 0 019 7.5V8a2 2 0 004 0 2 2 0 011.523-1.943A5.977 5.977 0 0116 10c0 .34-.028.675-.083 1H15a2 2 0 00-2 2v2.197A5.973 5.973 0 0110 16v-2a2 2 0 00-2-2 2 2 0 01-2-2 2 2 0 00-1.668-1.973z"
                       clipRule="evenodd"
                     />
                   </svg>

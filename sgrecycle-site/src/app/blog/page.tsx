@@ -204,11 +204,8 @@ export default function BlogPage() {
 
                         {/* Meta */}
                         <div className="flex items-center justify-between text-sm text-gray-500">
-                          <div className="flex items-center space-x-4">
+                          <div className="flex items-center">
                             <span>{formatDate(post.publishedDate)}</span>
-                            {post.readingTime && (
-                              <span>{post.readingTime} min read</span>
-                            )}
                           </div>
 
                           {/* Read More Arrow */}
@@ -233,27 +230,51 @@ export default function BlogPage() {
                 ))}
               </div>
             ) : (
-              <motion.div className="text-center py-16" variants={fadeInUp}>
-                <div className="text-6xl mb-4">📝</div>
-                <h3 className="text-2xl font-bold text-deep-blue mb-2">
-                  No articles found
-                </h3>
-                <p className="text-gray-600 mb-6">
-                  {searchTerm || selectedCategory !== 'All'
-                    ? 'Try adjusting your search or filter criteria.'
-                    : 'Check back soon for new articles!'}
-                </p>
-                {(searchTerm || selectedCategory !== 'All') && (
-                  <button
-                    onClick={() => {
-                      setSearchTerm('');
-                      setSelectedCategory('All');
-                    }}
-                    className="bg-eco-green hover:bg-eco-green/90 text-white font-semibold py-2 px-6 rounded-full transition-colors duration-200"
-                  >
-                    Clear Filters
-                  </button>
-                )}
+              <motion.div className="text-center py-20" variants={fadeInUp}>
+                <div className="bg-white rounded-xl p-12 shadow-sm border border-gray-100 max-w-md mx-auto">
+                  <div className="text-6xl mb-6">�</div>
+                  <h3 className="text-2xl font-bold text-deep-blue mb-4">
+                    {searchTerm || selectedCategory !== 'All' 
+                      ? 'No articles found'
+                      : 'Articles Coming Soon'
+                    }
+                  </h3>
+                  <p className="text-gray-600 mb-6 leading-relaxed">
+                    {searchTerm || selectedCategory !== 'All'
+                      ? 'Try adjusting your search or filter criteria to find relevant articles.'
+                      : 'We\'re preparing insightful articles about recycling technology, sustainability practices, and environmental innovation. Check back soon for expert insights and industry updates!'}
+                  </p>
+                  {(searchTerm || selectedCategory !== 'All') && (
+                    <button
+                      onClick={() => {
+                        setSearchTerm('');
+                        setSelectedCategory('All');
+                      }}
+                      className="bg-eco-green hover:bg-eco-green/90 text-white font-semibold py-3 px-6 rounded-lg transition-colors duration-200"
+                    >
+                      Clear Filters
+                    </button>
+                  )}
+                  {!searchTerm && selectedCategory === 'All' && (
+                    <div className="mt-6 pt-6 border-t border-gray-100">
+                      <p className="text-sm text-gray-500 mb-4">In the meantime, explore our other resources:</p>
+                      <div className="flex flex-col sm:flex-row gap-3 justify-center">
+                        <a 
+                          href="/case-studies"
+                          className="text-eco-green hover:text-eco-green/80 font-medium text-sm transition-colors"
+                        >
+                          View Case Studies →
+                        </a>
+                        <a 
+                          href="/solutions"
+                          className="text-eco-green hover:text-eco-green/80 font-medium text-sm transition-colors"
+                        >
+                          Explore Solutions →
+                        </a>
+                      </div>
+                    </div>
+                  )}
+                </div>
               </motion.div>
             )}
           </div>
@@ -262,7 +283,7 @@ export default function BlogPage() {
 
       {/* CTA Section */}
       <motion.section
-        className="py-16 bg-eco-green text-white"
+        className="py-16 bg-deep-blue text-white"
         variants={fadeInUp}
       >
         <div className="container mx-auto px-4">

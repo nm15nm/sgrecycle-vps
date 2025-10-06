@@ -143,17 +143,15 @@ export default function HeroSection() {
               className="text-4xl md:text-6xl lg:text-7xl font-bold text-deep-blue mb-6 leading-tight"
               variants={fadeInUp}
             >
-              Reimagining Waste for a{' '}
-              <span className="text-eco-green">Sustainable Future</span>
+              EU-Approved RVM Technology for{' '}
+              <span className="text-eco-green">Global Impact</span>
             </motion.h1>
 
             <motion.p
               className="text-xl md:text-2xl text-gray-700 mb-8 leading-relaxed"
               variants={fadeInUp}
             >
-              To revolutionise waste management through innovation, transforming
-              recyclables into valuable resources and empowering communities to
-              lead the shift toward a circular economy.
+              Advanced Reverse Vending Machines for aluminum cans and PET bottles, officially approved for EU's Deposit Return Systems and designed to support Extended Producer Responsibility worldwide.
             </motion.p>
 
             <motion.div

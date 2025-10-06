@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
+import { usePathname } from 'next/navigation';
 import { motion, AnimatePresence } from 'framer-motion';
 import Logo from './Logo';
 import { cn } from '@/lib/utils';
@@ -17,6 +18,12 @@ const navigation = [
 
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const pathname = usePathname();
+
+  const isActive = (href: string) => {
+    if (href === '/') return pathname === '/';
+    return pathname.startsWith(href);
+  };
 
   return (
     <motion.header
@@ -44,10 +51,22 @@ export default function Header() {
               <Link
                 key={item.name}
                 href={item.href}
-                className="text-deep-blue font-semibold hover:text-eco-green transition-colors duration-200 relative group"
+                className={cn(
+                  "font-semibold transition-colors duration-200 relative group",
+                  isActive(item.href) 
+                    ? "text-eco-green" 
+                    : "text-deep-blue hover:text-eco-green"
+                )}
               >
                 {item.name}
-                <span className="absolute -bottom-1 left-0 w-0 h-0.5 bg-eco-green transition-all duration-200 group-hover:w-full"></span>
+                <span 
+                  className={cn(
+                    "absolute -bottom-1 left-0 h-0.5 bg-eco-green transition-all duration-200",
+                    isActive(item.href) 
+                      ? "w-full" 
+                      : "w-0 group-hover:w-full"
+                  )}
+                ></span>
               </Link>
             ))}
 
@@ -55,7 +74,12 @@ export default function Header() {
             <motion.div whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
               <Link
                 href="/get-quote"
-                className="bg-eco-green text-white px-6 py-2 rounded-full font-semibold hover:bg-eco-green/90 transition-colors duration-200 shadow-md hover:shadow-lg"
+                className={cn(
+                  "px-6 py-2 rounded-full font-semibold transition-colors duration-200 shadow-md hover:shadow-lg",
+                  isActive('/get-quote')
+                    ? "bg-deep-blue text-white"
+                    : "bg-eco-green text-white hover:bg-eco-green/90"
+                )}
               >
                 Get Quote
               </Link>
@@ -107,7 +131,12 @@ export default function Header() {
                   <Link
                     key={item.name}
                     href={item.href}
-                    className="block text-deep-blue font-semibold hover:text-eco-green transition-colors duration-200"
+                    className={cn(
+                      "block font-semibold transition-colors duration-200",
+                      isActive(item.href)
+                        ? "text-eco-green"
+                        : "text-deep-blue hover:text-eco-green"
+                    )}
                     onClick={() => setIsMenuOpen(false)}
                   >
                     {item.name}
@@ -115,7 +144,12 @@ export default function Header() {
                 ))}
                 <Link
                   href="/get-quote"
-                  className="block bg-eco-green text-white px-6 py-3 rounded-full font-semibold text-center hover:bg-eco-green/90 transition-colors duration-200"
+                  className={cn(
+                    "block px-6 py-3 rounded-full font-semibold text-center transition-colors duration-200",
+                    isActive('/get-quote')
+                      ? "bg-deep-blue text-white"
+                      : "bg-eco-green text-white hover:bg-eco-green/90"
+                  )}
                   onClick={() => setIsMenuOpen(false)}
                 >
                   Get Quote

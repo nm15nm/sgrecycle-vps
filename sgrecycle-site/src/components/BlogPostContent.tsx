@@ -184,23 +184,6 @@ export default function BlogPostContent({ post }: BlogPostContentProps) {
                 {formatDate(post.publishedDate)}
               </span>
 
-              {post.readingTime && (
-                <span className="flex items-center">
-                  <svg
-                    className="w-5 h-5 mr-2"
-                    fill="currentColor"
-                    viewBox="0 0 20 20"
-                  >
-                    <path
-                      fillRule="evenodd"
-                      d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z"
-                      clipRule="evenodd"
-                    />
-                  </svg>
-                  {post.readingTime} min read
-                </span>
-              )}
-
               {post.author && (
                 <span className="flex items-center">
                   <svg
@@ -260,7 +243,15 @@ export default function BlogPostContent({ post }: BlogPostContentProps) {
               {/* Article Content */}
               <div className="lg:col-span-3">
                 <motion.div
-                  className="prose prose-lg max-w-none prose-headings:text-deep-blue prose-headings:font-bold prose-p:text-gray-700 prose-p:leading-relaxed prose-a:text-eco-green hover:prose-a:text-eco-green/80 prose-strong:text-deep-blue prose-ul:text-gray-700 prose-ol:text-gray-700"
+                  className="prose prose-lg max-w-none 
+                    prose-headings:text-deep-blue prose-headings:font-bold prose-headings:mb-4 prose-headings:mt-8
+                    prose-h1:text-3xl prose-h2:text-2xl prose-h3:text-xl 
+                    prose-p:text-gray-700 prose-p:leading-relaxed prose-p:mb-4
+                    prose-a:text-eco-green hover:prose-a:text-eco-green/80 prose-a:underline
+                    prose-strong:text-deep-blue prose-strong:font-semibold
+                    prose-ul:text-gray-700 prose-ul:mb-4 prose-li:mb-2
+                    prose-ol:text-gray-700 prose-ol:mb-4
+                    prose-blockquote:border-l-4 prose-blockquote:border-eco-green prose-blockquote:pl-4 prose-blockquote:italic"
                   variants={fadeInUp}
                   dangerouslySetInnerHTML={{ __html: post.content }}
                 />
@@ -352,10 +343,10 @@ export default function BlogPostContent({ post }: BlogPostContentProps) {
                       Learn more about our sustainable recycling solutions.
                     </p>
                     <Link
-                      href="/contact"
+                      href="/get-quote"
                       className="block w-full bg-white text-eco-green text-center py-2 px-4 rounded-lg font-semibold hover:bg-gray-100 transition-colors duration-200"
                     >
-                      Contact Us
+                      Get Quote
                     </Link>
                   </div>
                 </motion.div>

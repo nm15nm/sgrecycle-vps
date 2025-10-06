@@ -84,12 +84,7 @@ export default function BlogCard({ post, index }: BlogCardProps) {
             </span>
           </div>
 
-          {/* Read Time Badge */}
-          <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-3 py-1 rounded-full">
-            <span className="text-xs font-semibold text-deep-blue">
-              {post.readTime} min read
-            </span>
-          </div>
+
         </div>
 
         {/* Content */}

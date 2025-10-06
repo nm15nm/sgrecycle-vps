@@ -11,13 +11,13 @@
   "scope": "/",
   "icons": [
     {
-      "src": "/icons/icon-72x72.png",
-      "sizes": "72x72",
-      "type": "image/png",
+      "src": "/icons/favicon-32x32.webp",
+      "sizes": "32x32",
+      "type": "image/webp",
       "purpose": "any maskable"
     },
     {
-      "src": "/icons/icon-96x96.png",
+      "src": "/icons/favicon-32x32.webp",
       "sizes": "96x96",
       "type": "image/png",
       "purpose": "any maskable"
@@ -62,10 +62,10 @@
   "categories": ["business", "environment", "technology"],
   "shortcuts": [
     {
-      "name": "Contact Us",
-      "short_name": "Contact",
-      "description": "Get in touch with SG Recycle",
-      "url": "/contact",
+      "name": "Get Quote",
+      "short_name": "Quote",
+      "description": "Get a quote for recycling solutions",
+      "url": "/get-quote",
       "icons": [{ "src": "/icons/contact-96x96.png", "sizes": "96x96" }]
     },
     {

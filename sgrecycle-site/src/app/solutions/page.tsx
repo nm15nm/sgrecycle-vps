@@ -328,40 +328,7 @@ export default function SolutionsPage() {
         </div>
       ))}
 
-      {/* Final CTA Section */}
-      <motion.section 
-        className="py-20 bg-eco-green text-white"
-        initial="initial"
-        whileInView="animate"
-        viewport={{ once: true }}
-        variants={staggerContainer}
-      >
-        <div className="container mx-auto px-4">
-          <motion.div className="text-center" variants={fadeInUp}>
-            <h2 className="text-3xl lg:text-4xl font-bold mb-6">
-              Ready to Transform Your Waste Management?
-            </h2>
-            <p className="text-xl text-white/90 mb-8 max-w-3xl mx-auto">
-              Join leading organizations worldwide who trust SG Recycle's innovative solutions 
-              to reduce costs, increase efficiency, and drive sustainability.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a 
-                href="/get-quote"
-                className="bg-white text-eco-green hover:bg-gray-100 px-8 py-4 rounded-lg font-semibold transition-colors text-center"
-              >
-                Get Custom Quote
-              </a>
-              <a 
-                href="/case-studies"
-                className="border-2 border-white text-white hover:bg-white hover:text-eco-green px-8 py-4 rounded-lg font-semibold transition-colors text-center"
-              >
-                View Case Studies
-              </a>
-            </div>
-          </motion.div>
-        </div>
-      </motion.section>
+
     </div>
   );
 }
